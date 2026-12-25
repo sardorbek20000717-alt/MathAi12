@@ -493,3 +493,4 @@ warn_on_root = 1
 #        buildozer --profile demo android debug
 #
 #   Environment variable overrides have priority over profile overrides.
+p4a.branch = v2024.01.21

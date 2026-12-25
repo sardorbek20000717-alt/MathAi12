@@ -78,7 +78,7 @@ jobs:
       - name: Install Buildozer
         run: |
           python -m pip install --upgrade pip setuptools wheel
-          pip install buildozer Cython==0.29.36
+          pip install buildozer==1.6.0 Cython==0.29.36
 
       - name: Prepare Buildozer SDK
         run: |

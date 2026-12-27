@@ -342,7 +342,7 @@ p4a.commit = 957a3e5f8c270f7aa648ba185e5a68c1077a798d
 #p4a.source_dir =
 
 # (str) The directory in which python-for-android should look for your own build recipes (if any)
-#p4a.local_recipes =
+p4a.local_recipes = ./p4a-recipes
 
 # (str) Filename to the hook for p4a
 #p4a.hook =

@@ -1,15 +1,12 @@
 from pythonforandroid.recipe import PythonRecipe
 
-
 class SympyRecipe(PythonRecipe):
-    version = '1.1.1'
-    url = 'https://github.com/sympy/sympy/releases/download/sympy-{version}/sympy-{version}.tar.gz'
-
-    depends = ['mpmath']
+    name = 'sympy'
+    version = '1.14.0'
+    url = 'https://pypi.io/packages/source/s/sympy/sympy-{version}.tar.gz'
+    depends = ['python3', 'setuptools', 'mpmath>=0.19']
     call_hostpython_via_targetpython = False
-    install_in_hostpython = True
-
-    patches = ['fix_timeutils.patch', 'fix_pretty_print.patch']
-
+    install_in_hostpython = False
+    install_in_targetpython = True
 
 recipe = SympyRecipe()
